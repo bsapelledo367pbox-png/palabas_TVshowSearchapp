@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10141c" />
+    <title>Palabas · Movie & TV Search</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-row">
+        <a class="brand" href="index.html" aria-label="Palabas home">
+          <h1 class="logo">🎬 Pala<span>bas</span></h1>
+        </a>
+        <span id="modeBadge" class="badge">TMDB · Live search</span>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="intro">
+        <p class="eyebrow">YOUR MOVIE & TV GUIDE</p>
+        <h2>Find something <span>good to watch.</span></h2>
+        <p class="intro-copy">Search movies and TV series, explore details, and discover the cast.</p>
+      </section>
+
+      <form id="searchForm" class="search" autocomplete="off">
+        <label for="query" class="sr-only">Movie or TV show title</label>
+        <input id="query" type="search" placeholder="Search movies or TV series…" autocomplete="off" />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="toolbar">
+        <p id="status" class="status info" role="status" aria-live="polite">Enter a title to start searching.</p>
+        <label class="filter-label" for="typeFilter">Show:
+          <select id="typeFilter">
+            <option value="all">All</option>
+            <option value="movie">Movies</option>
+            <option value="tv">TV Series</option>
+          </select>
+        </label>
+      </div>
+
+      <section id="results" class="grid" aria-label="Search results"></section>
+    </main>
+
+    <dialog id="details" class="details" aria-labelledby="detailsTitle">
+      <button id="closeDetails" class="close" type="button" aria-label="Close details">×</button>
+      <div id="detailsBody" class="details-body"></div>
+    </dialog>
+
+    <footer class="wrap footer">
+      <p>Movie and TV information provided by <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">The Movie Database (TMDB)</a>.</p>
+      <p class="attribution">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
